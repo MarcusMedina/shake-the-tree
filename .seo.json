@@ -1,0 +1,13 @@
+{
+  "name": "Shake the Tree",
+  "description": "A Christmas tree toy: drag the star sideways and let go. The tree sways while baubles, squirrels, cats and other random things fly out. Free, in your browser.",
+  "tagline": "A Christmas tree toy: drag the star and let go",
+  "url": "https://marcusmedina.github.io/shake-the-tree/",
+  "languages": ["en", "sv"],
+  "schema_type": "WebApplication",
+  "category": "GameApplication",
+  "emoji": "🎄",
+  "bg": "#090E2E",
+  "fg": "#FFE9A8",
+  "keywords": ["christmas tree", "julgran", "shake the tree", "browser toy", "canvas"]
+}
